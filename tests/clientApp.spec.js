@@ -21,9 +21,14 @@ for(let i = 0; i<count; i++)
 {
     if(await products.nth(i).locator('b').textContent() === productName)
         //add product to cart
-    await products.nth(i).locator("text =Add To Cart" ).click();
-    
+    {
+      await products.nth(i).locator("text =Add To Cart" ).click();
+      break;
+   }
+  
 }
+
+
 await page.locator('[routerlink*="cart"]').click();
 await page.locator('div li').first().waitFor();
 const bool = await page.locator("h3:has-text('ZARA COAT 3')").isVisible();
