@@ -1,7 +1,7 @@
 const {test,expect} = require('@playwright/test');
 
 
-test('assignment', async ({page})=>
+test('assignment2', async ({page})=>
 
 {
     const email = 'onyejegodwin@gmail.com';

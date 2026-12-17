@@ -28,7 +28,7 @@ test.beforeAll(async ({ browser }) => {
  
 })
  
-test('@Client App login', async () => {
+test('@API Client App login', async () => {
     
     const email = "rahulshettyw@gmail.com";
     const productName = 'ZARA COAT 3';

@@ -1,6 +1,7 @@
 import{test, expect} from '@playwright/test';
+//test.describe.configure({mode:'parallel'});
 
-test("more validation", async({page})=>{
+test('@Web Popup validation', async({page})=>{
 
     await page.goto('https://rahulshettyacademy.com/AutomationPractice');
    // await page.goto('google.com');
@@ -35,7 +36,7 @@ await page.screenshot({path: 'screenshot.png'});
 await expect(page.locator('#displayed-text')).toBeHidden();
 });
 
-test.only('visual comparison', async ({page})=>{
+test('visual comparison', async ({page})=>{
 await page.goto('https://google.com/');
 expect(await page.screenshot()).toMatchSnapshot('landing.png');
 

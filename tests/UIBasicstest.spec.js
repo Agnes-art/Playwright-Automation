@@ -30,7 +30,7 @@ const allTitles = await cardTitle.allTextContent();
 //context- to open a new browser (instance) that do not carry properties of previous browser
 
 
-test('UI dropdown', async ({page})=>
+test('@Web UI dropdown', async ({page})=>
     {
         const userName = page.locator("[name='username']")
 const signIn = page.locator("[type='submit']")

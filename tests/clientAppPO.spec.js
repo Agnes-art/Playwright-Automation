@@ -7,7 +7,7 @@ const dataset = JSON.parse (JSON.stringify(require('../utils/placeorderTestData.
 for(const data of dataset)
 {
 
-test(`Client App Login for ${data.productName}`, async ({page})=>
+test(`@Web Client App Login for ${data.productName}`, async ({page})=>
 
 {
    const poManager = new POManager(page);
@@ -32,7 +32,7 @@ const orderId = await checkoutPage.fillForm(data.username);
 
 
 
-customtest.only('Client App Login for', async ({page,testDataForOrder})=>
+customtest('Client App Login for', async ({page,testDataForOrder})=>
 
 {
    const poManager = new POManager(page);

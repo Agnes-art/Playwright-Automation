@@ -36,7 +36,7 @@ headers:{
 
 
 
-test('place an order', async ({page})=>
+test(' @API place an order', async ({page})=>
 
 
  {

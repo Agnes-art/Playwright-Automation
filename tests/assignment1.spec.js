@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('test', async ({ page }) => {
+test('assignment1', async ({ page }) => {
     const email = 'asss292@yopmail.com';
     const password = 'Password@188';
     const eventTitle = 'Test Event4';
