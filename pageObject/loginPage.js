@@ -1,4 +1,10 @@
-class loginPage{
+ const { expect } = require('@playwright/test');
+
+ 
+ 
+  class LoginPage
+ {
+    
 
     constructor(page) 
     {
@@ -24,4 +30,4 @@ await this.page.waitForLoadState('networkidle');
 
 }
 
-module.exports = loginPage;
+module.exports = LoginPage;

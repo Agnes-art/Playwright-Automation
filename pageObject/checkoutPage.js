@@ -1,7 +1,9 @@
 const { expect } = require('@playwright/test');
 
-class checkoutPage
+
+  class CheckoutPage
 {
+  
  constructor(page)
 
  {
@@ -9,7 +11,7 @@ class checkoutPage
     this.listItem = page.locator('div li');
     this.checkout = page.locator("text=Checkout");
     this.selectCountry = page.locator("[placeholder*='Country']");
-    this.orderIdIdLabel = page.locator(".em-spacer-1 .ng-star-inserted");
+    this.orderIdLabel = page.locator(".em-spacer-1 .ng-star-inserted");
     this.thankYou = page.locator(".hero-primary");
     this.submit = page.locator(".action__submit");
     this.emailLabel = page.locator(".user__name [type= 'text']").first();
@@ -32,7 +34,8 @@ async fillForm(username)
    await this.dropdown.waitFor();
    const optionsCount = await this.dropdown.locator("button").count();
    for (let i = 0; i < optionsCount; ++i) {
-      const text = await this.dropdown.locator("button").nth(i).textContent();
+     
+     const text = await this.dropdown.locator("button").nth(i).textContent();
       if (text.trim() === "India") {
    await this.dropdown.locator("button").nth(i).click();
    break;
@@ -44,7 +47,7 @@ async fillForm(username)
    //await page.locator(".field [type= 'text']").last().fill(2345);
    await this.submit.click();
   await  expect(this.thankYou).toHaveText('Thankyou for the order.');
-   const orderId = await this.orderIdIdLabel.textContent();
+   const orderId = await this.orderIdLabel.textContent();
    console.log(orderId);
    return orderId;
 
@@ -59,4 +62,4 @@ async fillForm(username)
 
 }
 
-module.exports = checkoutPage;
+module.exports = CheckoutPage;

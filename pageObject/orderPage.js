@@ -1,6 +1,9 @@
 const { expect } = require('@playwright/test');
 
-class orderPage{
+
+class OrderPage
+{
+
 
     constructor(page)
     {
@@ -28,11 +31,11 @@ async openOrderDetails (orderId)
   this.orderDetails.textContent();
    expect(orderId.includes(orderIdDetails)).toBeTruthy();
 
-}
 
 
 }
-module.exports = orderPage;
+}
+module.exports = OrderPage;
 
   
    
