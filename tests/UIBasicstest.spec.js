@@ -16,8 +16,8 @@ await password.fill("Learning@830$3mK2");
 await signIn.click();
 console.log(await page.locator("[style*='block']").textContent()); //textContext is used to grab the context of a text
 await expect (page.locator("[style*='block']")).toContainText('Incorrect');
-await userName.fill("");
 await userName.fill("rahulshettyacademy");
+await password.fill("Learning@830$3mK2");
 await signIn.click();
 //console.log (await page.locator('.card-body a').first().textContent());
 // console.log(await page.locator('.card-body a').nth(1).textContent());

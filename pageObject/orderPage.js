@@ -27,7 +27,7 @@ async openOrderDetails (orderId)
          break;
       }
    }
-   const orderIdDetails = (await this.orderDetails.textContent()).trim();
+   const orderIdDetails = (await  this.orderDetails.textContent()).trim();
   this.orderDetails.textContent();
    expect(orderId.includes(orderIdDetails)).toBeTruthy();
 

@@ -23,7 +23,7 @@ projects: [
         name: 'safari',
        use: {
    browserName: 'webkit',
-   headless: true,
+   headless: false,
   actionTimeout: 10 * 1000,
   navigationTimeout: 30*1000,
   screenshot: 'on',
